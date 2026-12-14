@@ -31,6 +31,8 @@ import styles from './HomePage.module.css'
 import { UPDATES } from './updates'
 
 const TOAST_DURATION_MS = 2500
+/** 後継サービス。サービス終了のお知らせから案内する */
+const QUINA_URL = 'https://quina.poker/'
 
 function timerName(config: TournamentConfig): string {
   return config.title || '(無題)'
@@ -280,6 +282,27 @@ export default function HomePage() {
         {roomName && <span className={styles.navStore}>{roomName}</span>}
       </header>
       <div className={styles.content}>
+        <section className={styles.notice} aria-labelledby="closing-notice-title">
+          <h2 id="closing-notice-title" className={styles.noticeTitle}>
+            サービス終了と新サービス「Quina」のお知らせ
+          </h2>
+          <p className={styles.noticeText}>
+            これまでご愛用いただきありがとうございます。このサービスは
+            2026年12月21日に終了予定です。
+            <br />
+            新サービス「Quina」をリリースしましたので、ぜひご登録ください。
+            <br />
+            トーナメントの設定は「すべてエクスポート」で書き出すと、Quina に移行できます。
+          </p>
+          <a
+            className={styles.noticeLink}
+            href={QUINA_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Quina を開く({QUINA_URL})
+          </a>
+        </section>
         <div className={styles.pageHeader}>
           <div className={styles.headings}>
             {storeDraft === null ? (

@@ -35,6 +35,38 @@
   padding: 44.8px 48px 96px;
 }
 
+.notice {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11.2px;
+  margin-bottom: 44.8px;
+  padding: 22.4px 28px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.noticeTitle {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.noticeText {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.noticeLink {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+
 .pageHeader {
   display: flex;
   align-items: flex-end;
